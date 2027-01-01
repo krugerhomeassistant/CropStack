@@ -56,7 +56,7 @@ requirements:
       evidence: extension-service
       confidence: medium
       sources:
-      - {ref: harrington-osu, locator: Table 1 (°F converted to °C), retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+      - {ref: harrington-osu, locator: Table 1 (°F converted to °C), retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   temperature:
     stress_min:
       value: 4.0
@@ -100,7 +100,7 @@ params:
     evidence: traditional
     confidence: low
     estimate: true
-    qualifiers: {basis: 'typical home-garden yield per crop cycle; replace with an extension-service figure'}
+    qualifiers: {basis: typical home-garden yield per crop cycle; replace with an extension-service figure}
   height_max:
     value: 0.4
     unit: m
@@ -175,56 +175,56 @@ params:
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   - value: 31.0
     unit: d
     qualifiers: {soil_temp_c: 5.0}
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   - value: 13.0
     unit: d
     qualifiers: {soil_temp_c: 10.0}
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   - value: 7.0
     unit: d
     qualifiers: {soil_temp_c: 15.0}
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   - value: 5.0
     unit: d
     qualifiers: {soil_temp_c: 20.0}
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   - value: 4.0
     unit: d
     qualifiers: {soil_temp_c: 25.0}
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   - value: 4.0
     unit: d
     qualifiers: {soil_temp_c: 30.0}
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   - value: 12.0
     unit: d
     qualifiers: {soil_temp_c: 35.0}
     evidence: extension-service
     confidence: medium
     sources:
-    - {ref: harrington-osu, locator: Table 2, retrieved: 2026-10-10, snapshot: 'sha256:189b1059f040263e1a9e60894621e8c8356dea18da8091774015388a7700098f'}
+    - {ref: harrington-osu, locator: Table 2, retrieved: 2027-01-01, snapshot: 'sha256:ac748ba6fe4c3a69e0a397e7a77d521111e128a4839a9cea6a492f8106dbdfed'}
   row_spacing:
     value: 15
     unit: cm
